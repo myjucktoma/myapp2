@@ -1,0 +1,16 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+.env*
+*.log
+
+# IDE
+.vscode/
+.DS_Store
+
+# 기타
+myapp1-mirror-backup/
